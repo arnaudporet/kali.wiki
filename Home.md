@@ -1,1 +1,1 @@
-Welcome to the kali-targ wiki!
+Welcome to the kali wiki!
